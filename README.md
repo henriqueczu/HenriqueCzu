@@ -1,7 +1,7 @@
 # 👩🏻‍💻 Henrique Czurlinovics
 **`Desenvolvedor Full-Stack`**
 
-Me chamo Henrique Czurlinovics, tenho 21 anos e sou natural de Jundiai - São Paulo. Sou formado em Análise e Desenvolvimento de Sistemas na FATEC e atualmente trabalho como Desenvolvedor Full-Stack em uma plataforma desenvolvida para gerenciamento de câmeras em nuvem.
+Me chamo Henrique Czurlinovics, tenho 22 anos e sou natural de Jundiai - São Paulo. Sou formado em Análise e Desenvolvimento de Sistemas na FATEC e atualmente trabalho como Desenvolvedor Full-Stack em uma plataforma desenvolvida para gerenciamento de câmeras em nuvem.
 
 ---
 
